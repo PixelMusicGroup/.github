@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/banner.png" alt="PixelMusicGroup — Music players for Android and desktop" width="100%">
+  <img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/platforms.png" alt="PixelMusicGroup — Android phones and Windows desktop with Home and Now Playing" width="100%">
   <br><br>
   <a href="https://github.com/orgs/PixelMusicGroup/repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/repos-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/repos-light.png" alt="Repositories" height="44"></picture></a>
   <a href="https://github.com/orgs/PixelMusicGroup/people"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/people-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/people-light.png" alt="People" height="44"></picture></a>

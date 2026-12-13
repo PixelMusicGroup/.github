@@ -13,8 +13,8 @@ We’re **PixelMusicGroup**, a community of people who build, test, and use Pixe
 | Project | Downloads | Source |
 | --- | --- | --- |
 | **[PixelMusic Desktop](https://github.com/PixelMusicGroup/PixelMusicDesktop)** | [Windows releases](https://github.com/PixelMusicGroup/PixelMusicDesktop/releases) | [Desktop source](https://github.com/Rajat-Solankii/PixelMusic-src) · [Original releases](https://github.com/Rajat-Solankii/PixelMusic) |
-| **[PixelMusic Android](https://github.com/PixelMusicGroup/PixelMusicAndroid)** | [Android releases](https://github.com/PixelMusicGroup/PixelMusicAndroid/releases) | Fork of [ianshulyadav/PixelMusic](https://github.com/ianshulyadav/PixelMusic) |
-| **[ThePixelMusic](https://github.com/PixelMusicGroup/ThePixelMusic)** | [Android and Wear OS releases](https://github.com/PixelMusicGroup/ThePixelMusic/releases) | Fork of [ianshulyadav/ThePixelMusic](https://github.com/ianshulyadav/ThePixelMusic) |
+| **[PixelMusic Android](https://github.com/PixelMusicGroup/PixelMusicAndroid)** | [Android releases](https://github.com/PixelMusicGroup/PixelMusicAndroid/releases) | [ianshulyadav/PixelMusic](https://github.com/ianshulyadav/PixelMusic) |
+| **[ThePixelMusic](https://github.com/PixelMusicGroup/ThePixelMusic)** | [Android and Wear OS releases](https://github.com/PixelMusicGroup/ThePixelMusic/releases) | [ianshulyadav/ThePixelMusic](https://github.com/ianshulyadav/ThePixelMusic) |
 
 <details>
 <summary><b>Explore features by platform</b></summary>

@@ -14,7 +14,6 @@ We’re **PixelMusicGroup**, a community of people who build, test, and use Pixe
 | --- | --- | --- |
 | **[PixelMusic Desktop](https://github.com/PixelMusicGroup/PixelMusicDesktop)** | [Windows releases](https://github.com/PixelMusicGroup/PixelMusicDesktop/releases) | [Desktop source](https://github.com/Rajat-Solankii/PixelMusic-src) · [Original releases](https://github.com/Rajat-Solankii/PixelMusic) |
 | **[PixelMusic Android](https://github.com/PixelMusicGroup/PixelMusicAndroid)** | [Android releases](https://github.com/PixelMusicGroup/PixelMusicAndroid/releases) | [ianshulyadav/PixelMusic](https://github.com/ianshulyadav/PixelMusic) |
-| **[ThePixelMusic](https://github.com/PixelMusicGroup/ThePixelMusic)** | [Android and Wear OS releases](https://github.com/PixelMusicGroup/ThePixelMusic/releases) | [ianshulyadav/ThePixelMusic](https://github.com/ianshulyadav/ThePixelMusic) |
 
 <details>
 <summary><b>Explore features by platform</b></summary>
@@ -44,7 +43,7 @@ We’re **PixelMusicGroup**, a community of people who build, test, and use Pixe
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/contribute-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/contribute-light.png" alt="Get involved" width="100%"></picture></h2>
 
-**Found a bug?** Open an issue for [Desktop](https://github.com/PixelMusicGroup/PixelMusicDesktop/issues), [PixelMusic Android](https://github.com/ianshulyadav/PixelMusic/issues), or [ThePixelMusic](https://github.com/ianshulyadav/ThePixelMusic/issues). Include your device, operating system, PixelMusic version, and the steps that trigger the problem.
+**Found a bug?** Open an issue for [Desktop](https://github.com/PixelMusicGroup/PixelMusicDesktop/issues), [PixelMusic Android](https://github.com/ianshulyadav/PixelMusic/issues). Include your device, operating system, PixelMusic version, and the steps that trigger the problem.
 
 **Have an idea?** Tell us what you were trying to do while listening and where you got stuck. If someone has already opened an issue, add your example there.
 
@@ -52,10 +51,10 @@ We’re **PixelMusicGroup**, a community of people who build, test, and use Pixe
 
 ## Featured contributors
 
-<p align="center">
-  <a href="https://github.com/Rajat-Solankii"><img src="https://github.com/Rajat-Solankii.png?size=144" width="72" alt="Rajat-Solankii"></a>
+<p align="center"><a href="https://github.com/ianshulyadav"><img src="https://github.com/ianshulyadav.png?size=144" width="72" alt="ianshulyadav">
+  </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/ianshulyadav"><img src="https://github.com/ianshulyadav.png?size=144" width="72" alt="ianshulyadav"></a>
+  <a href="https://github.com/Rajat-Solankii"><img src="https://github.com/Rajat-Solankii.png?size=144" width="72" alt="Rajat-Solankii"></a>
   <br>
-  <a href="https://github.com/Rajat-Solankii">@Rajat-Solankii</a> · <a href="https://github.com/ianshulyadav">@ianshulyadav</a>
+  <a href="https://github.com/ianshulyadav">@ianshulyadav</a> · <a href="https://github.com/Rajat-Solankii">@Rajat-Solankii</a>
 </p>

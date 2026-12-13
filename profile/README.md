@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/platforms.png" alt="PixelMusicGroup — Android phones and Windows desktop with Home and Now Playing" width="100%">
+  <img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/showcase.png" alt="PixelMusicGroup — Android phones and Windows desktop with Home and Now Playing" width="100%">
   <br><br>
   <a href="https://github.com/orgs/PixelMusicGroup/repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/repos-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/repos-light.png" alt="Repositories" height="44"></picture></a>
   <a href="https://github.com/orgs/PixelMusicGroup/people"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/people-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/people-light.png" alt="People" height="44"></picture></a>
@@ -14,6 +14,32 @@ We’re **PixelMusicGroup**, a community of people who build, test, and use Pixe
 | --- | --- |
 | **[PixelMusic Desktop](https://github.com/PixelMusicGroup/PixelMusicDesktop)** | Follow Windows builds, check [releases](https://github.com/PixelMusicGroup/PixelMusicDesktop/releases), or [report a desktop issue](https://github.com/PixelMusicGroup/PixelMusicDesktop/issues). |
 | **[PixelMusic for Android](https://github.com/ianshulyadav/PixelMusic)** | Explore the Kotlin source, [download a build](https://github.com/ianshulyadav/PixelMusic/releases), or [report an Android issue](https://github.com/ianshulyadav/PixelMusic/issues). |
+
+<details>
+<summary><b>Explore features by platform</b></summary>
+
+### Android and Windows
+
+- Stream YouTube Music, browse playlists, and play local files.
+- Listen in lossless FLAC, adjust the equalizer, and follow synced lyrics.
+- Match the player’s colors to your album art and track listening with Last.fm.
+
+### Android
+
+- Stream from Telegram, sync your YouTube Music library, and import Spotify or YouTube playlists.
+- Play FLAC, ALAC, WAV, APE, AAC, Opus, Ogg, and MP3. Adjust the 10-band equalizer, bass boost, loudness normalization, gapless playback, and crossfade.
+- Cache LRCLIB lyrics, adjust timing, and view translations or phonetic readings.
+- Generate playlists from a prompt, use autoplay, and share song cards.
+- Listen with Android Auto, Google Cast, or Wear OS and scrobble to ListenBrainz.
+
+### Windows
+
+- Stream from JioSaavn or Monochrome and download music for offline listening.
+- Browse Your Mix, Daily Mix, recently played tracks, listening stats, and queue history. Replay a previous queue.
+- Search LRCLIB, import or export LRC files, adjust timing, and show romanized lyrics.
+- Switch between light and dark themes, use the mini player or floating controls, and set a sleep timer.
+
+</details>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/contribute-dark.png"><img src="https://raw.githubusercontent.com/PixelMusicGroup/.github/main/profile/assets/contribute-light.png" alt="Get involved" width="100%"></picture></h2>
 
